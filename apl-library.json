@@ -1,0 +1,20 @@
+{
+  "name": "rookiepy",
+  "package": "rookiepy",
+  "version": "1.0.0",
+  "title": "مكتبة rookiepy للغة APL",
+  "description": "مكتبة rookiepy للغة APL. كلمات عربية للغة APL تلف حزمة rookiepy.",
+  "entry": "rookiepy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rookiepy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rookiepy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rookiepy"
+}
