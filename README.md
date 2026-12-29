@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة rookiepy للغة APL
 
 مكتبة rookiepy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rookiepy`.
